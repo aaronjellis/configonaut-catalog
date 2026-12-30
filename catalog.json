@@ -2213,6 +2213,38 @@
       ]
     },
     {
+      "id": "altworthy",
+      "name": "Altworthy",
+      "description": "Find alternatives to Big Tech apps and compare ownership, prices and licenses with dated sources.",
+      "category": "search",
+      "tags": [
+        "search",
+        "software",
+        "alternatives",
+        "ownership"
+      ],
+      "publisher": {
+        "name": "Altworthy",
+        "type": "vendor",
+        "verified": false
+      },
+      "homepage": "https://altworthy.com/agents",
+      "repository": "https://github.com/robertkeus/altworthy-mcp",
+      "license": "Proprietary",
+      "popularity": 0,
+      "transport": "remote",
+      "config": {
+        "url": "https://altworthy.com/mcp"
+      },
+      "prerequisites": [],
+      "install": [
+        {
+          "type": "none"
+        }
+      ],
+      "setupNotes": "No account or key is needed for the ten lookup tools. OAuth is required to submit products, suggest corrections or check submission status."
+    },
+    {
       "id": "slack",
       "name": "Slack",
       "description": "Read and search Slack channels and messages.",
